@@ -1,0 +1,17 @@
+{
+  "name": "나만의 왁뿌볼",
+  "short_name": "왁뿌볼",
+  "description": "왁뿌볼·말랑이·슬라임·키캡을 3D로 만들고 꾹꾹 누르는 촉감 놀이",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffe1ec",
+  "theme_color": "#ff7fb0",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
